@@ -43,9 +43,6 @@
   gap: 40px;
 }
 
-header .container {
-  display: flex;
-}
 .address-mg {
   margin-left: auto;
 }

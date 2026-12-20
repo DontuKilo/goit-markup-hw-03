@@ -24,12 +24,14 @@
 }
 .nav-link {
   color: #2e2f42;
+  display: block;
+  padding-top: 24px;
+  padding-bottom: 24px;
 }
 
 .address-link {
   color: inherit;
 }
-
 .address {
   font-weight: 400;
   font-size: 16px;
@@ -42,20 +44,17 @@
 }
 
 header .container {
-  padding-top: 24px;
-  padding-left: 24px;
   display: flex;
 }
 .address-mg {
   margin-left: auto;
 }
 header {
-  border-bottom: 1px solid #5f5f5f;
+  border-bottom: 1px solid #e7e9fc;
 }
 .header-align {
   display: flex;
   align-items: center;
-  padding-bottom: 24px;
 }
 .address-link:hover,
 .address-link:focus {

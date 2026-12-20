@@ -15,7 +15,7 @@
 .team-item {
   background-color: #ffffff;
   border: 1px solid #e2e2e2;
-  border-radius: 5px;
+  border-radius: 0 0 4 4;
   overflow: hidden;
 }
 .team-member {
@@ -25,6 +25,7 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
+  margin-bottom: 8px;
 }
 .team-role {
   font-weight: 400;
@@ -39,6 +40,5 @@
   gap: 24px;
 }
 .teamhp {
-  padding-top: 32px;
-  padding-bottom: 32px;
+  padding: 32px 16px;
 }

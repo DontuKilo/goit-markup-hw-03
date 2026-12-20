@@ -18,3 +18,9 @@
   padding-top: 120px;
   padding-bottom: 120px;
 }
+.feature-item {
+  width: calc((100% - 72px) / 4);
+}
+.features.titles {
+  margin-bottom: 8px;
+}

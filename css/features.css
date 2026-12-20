@@ -21,6 +21,6 @@
 .feature-item {
   width: calc((100% - 72px) / 4);
 }
-.features.titles {
+.features-titles {
   margin-bottom: 8px;
 }

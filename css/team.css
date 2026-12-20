@@ -15,7 +15,7 @@
 .team-item {
   background-color: #ffffff;
   border: 1px solid #e2e2e2;
-  border-radius: 0 0 4 4;
+  border-radius: 0 0 4px 4px;
   overflow: hidden;
 }
 .team-member {

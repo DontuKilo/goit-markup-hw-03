@@ -1,5 +1,7 @@
 .team {
   background-color: #f4f4fd;
+  padding-top: 120px;
+  padding-bottom: 120px;
 }
 .team-title {
   font-weight: 700;
@@ -8,9 +10,13 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
+  margin-bottom: 72px;
 }
 .team-item {
   background-color: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 5px;
+  overflow: hidden;
 }
 .team-member {
   font-weight: 500;
@@ -27,4 +33,12 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #434455;
+}
+.team-display {
+  display: flex;
+  gap: 24px;
+}
+.teamhp {
+  padding-top: 32px;
+  padding-bottom: 32px;
 }

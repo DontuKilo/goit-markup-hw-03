@@ -1,4 +1,6 @@
 .footer {
+  padding-top: 100px;
+  padding-bottom: 100px;
   background-color: #2e2f42;
 }
 .footer p {
@@ -21,4 +23,8 @@
 }
 .logowd {
   color: #4d5ae5;
+}
+.footer-text {
+  max-width: 264px;
+  margin-top: 16px;
 }

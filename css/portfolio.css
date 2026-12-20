@@ -5,6 +5,7 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
+  margin-bottom: 72px;
 }
 .portfolio h3 {
   font-weight: 500;
@@ -19,4 +20,25 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
+}
+
+.portfolio {
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+.portfolio-display {
+  display: flex;
+  flex-wrap: wrap;
+}
+.portfolio-mg {
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.portfolio-item {
+  width: calc((100% - 48px) / 3);
+}
+.portfolio-description {
+  border: 2px solid #e2e2e2;
+  border-top: none;
+  padding: 32px 16px;
 }

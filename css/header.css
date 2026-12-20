@@ -18,14 +18,14 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #2e2f42;
+  display: flex;
+  gap: 40px;
+  margin-left: 76px;
 }
 .nav-link {
   color: #2e2f42;
 }
-.nav-link:hover,
-.nav-link:focus {
-  color: #404bbf;
-}
+
 .address-link {
   color: inherit;
 }
@@ -37,8 +37,31 @@
   letter-spacing: 0.02em;
   color: #434455;
   font-style: normal;
+  display: flex;
+  gap: 40px;
+}
+
+header .container {
+  padding-top: 24px;
+  padding-left: 24px;
+  display: flex;
+}
+.address-mg {
+  margin-left: auto;
+}
+header {
+  border-bottom: 1px solid #5f5f5f;
+}
+.header-align {
+  display: flex;
+  align-items: center;
+  padding-bottom: 24px;
 }
 .address-link:hover,
 .address-link:focus {
+  color: #404bbf;
+}
+.nav-link:hover,
+.nav-link:focus {
   color: #404bbf;
 }
